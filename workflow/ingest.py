@@ -11,7 +11,7 @@ supabase = create_client(SUPABASE_URL, SUPABASE_KEY)
 client = genai.Client(api_key=GEMINI_API_KEY)
 
 TABELA = "movies"
-MODEL = "gemini-embedding-001"  # ou outro disponível
+MODEL = "gemini-embedding-001"
 
 df = pd.read_csv("movies.csv")
 print(f"Carregados {len(df)} filmes")

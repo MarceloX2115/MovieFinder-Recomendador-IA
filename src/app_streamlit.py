@@ -3,15 +3,10 @@ import pandas as pd
 import sys
 import os 
 
-# -----------------
-# ⚠️ AJUSTE CRÍTICO DE IMPORTAÇÃO (Caminho 100% Robustos) ⚠️
-# -----------------
-
 # 1. Obtém o caminho absoluto deste arquivo (src/app_streamlit.py)
 CURRENT_FILE_PATH = os.path.realpath(__file__)
 
-# 2. Sobe dois níveis para encontrar o DIRETÓRIO RAIZ do projeto.
-# Ex: C:\...\Recomendação-filmes\src\app_streamlit.py -> C:\...\Recomendação-filmes
+# 2. Sobe dois níveis para encontrar o DIRETÓRIO RAIZ do projeto
 ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(CURRENT_FILE_PATH), os.pardir))
 
 # 3. Constrói o caminho completo para a pasta 'workflow'
@@ -35,9 +30,8 @@ except ImportError as e:
     st.stop()
 
 
-# -----------------
 # 🖥️ INTERFACE STREAMLIT
-# -----------------
+
 
 st.set_page_config(page_title="MovieFinder: Recomendador Semântico", layout="wide")
 
