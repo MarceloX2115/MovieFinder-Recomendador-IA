@@ -69,7 +69,7 @@ O código SQL para a criação da tabela (`movies`) e da função de busca por s
 
 ---
 
-## Link do Vídeo (Obrigatório)
+## Link do Vídeo
 
 (https://youtu.be/COJoSm_inX0?si=h-eAcDfXq98ILioR)
 
